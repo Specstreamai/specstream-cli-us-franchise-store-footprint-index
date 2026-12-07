@@ -1,0 +1,51 @@
+brand_label,sector_label,cat_label,city,state_name,region_label,hours_label,wikidata_id,source_url
+IHOP,Restaurants and Cafes,Restaurants,Oxford,Alabama,South,Open 24 Hours,Q1185675,https://restaurants.ihop.com/al/oxford/breakfast-1904-us-hwy-78-e-4456
+Jack's,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/oxford/4984-us-78
+Jack's,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/oxford/609-snow-st
+Jim 'N Nick's,Restaurants and Cafes,Restaurants,Oxford,Alabama,South,,Q122955601,https://www.jimnnicks.com/locations/al/oxford/50-oxford-exchange-boulevard
+Krispy Krunchy Chicken,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,Standard Hours,Q65087447,https://locations.krispykrunchy.com/al/oxford/1601-highway-21-south/-i20
+LongHorn Steakhouse,Restaurants and Cafes,Restaurants,Oxford,Alabama,South,,Q3259007,https://www.longhornsteakhouse.com/api/restaurants
+Moe's Southwest Grill,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,Extended Hours,Q6889938,https://locations.moes.com/al/oxford/50-commons-way
+Panda Express,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,,Q1358690,https://www.pandaexpress.com/locations/al/oxford/2628
+Panera Bread,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,Standard Hours,Q7130852,https://www.panerabread.com/content/panerabread_com/en-us/cafe/locations/al/oxford/21-commons-way
+Papa John's,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,Extended Hours,Q2759586,https://locations.papajohns.com/united-states/al/36203/oxford/1225-snow-st
+Pizza Hut,Restaurants and Cafes,Restaurants,Oxford,Alabama,South,Extended Hours,Q191615,https://locations.pizzahut.com/al/oxford/202-hamric-dr-e
+Popeyes,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,Extended Hours,Q1330910,https://www.popeyes.com/store-locator/store/restaurant_86690
+Smoothie King,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,,Q5491421,https://locations.smoothieking.com/ll/us/al/oxford/108-spring-branch-drive/
+Sonic,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/al/oxford/1405-barry-street/store-4577/
+Starbucks,Restaurants and Cafes,Cafes,Oxford,Alabama,South,Extended Hours,Q37158,https://www.starbucks.com/apiproxy/v1/locations?lat=&lng=-
+Subway,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Taco Bell,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,Extended Hours,Q752941,https://locations.tacobell.com/al/oxford/41-commons-way.html
+Taco Bell,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,Extended Hours,Q752941,https://locations.tacobell.com/al/oxford/504-hamric-dr-e.html
+Texas Roadhouse,Restaurants and Cafes,Restaurants,Oxford,Alabama,South,Extended Hours,Q7707945,https://texasroadhouse.olo.com/menu/oxford-al/
+Waffle House,Restaurants and Cafes,Restaurants,Oxford,Alabama,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/oxford-al-461/
+Waffle House,Restaurants and Cafes,Restaurants,Oxford,Alabama,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/oxford-al-864/
+Waffle House,Restaurants and Cafes,Restaurants,Oxford,Alabama,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/oxford-al-1284/
+Wendy's,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,Extended Hours,Q550258,https://locations.wendys.com/united-states/al/oxford/45-jimmy-hinton-dr
+Wendy's,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,Extended Hours,Q550258,https://locations.wendys.com/united-states/al/oxford/75-tower-road
+Zaxby's,QSR and Fast Food,Fast food restaurants,Oxford,Alabama,South,,Q8067525,https://www.zaxbys.com/locations/al/oxford/91-colonial-dr
+Arby's,QSR and Fast Food,Fast food restaurants,Anniston,Alabama,South,Extended Hours,Q630866,https://www.arbys.com/locations/us/al/anniston/5626-mcclellan-blvd/store-1783/
+Domino's,QSR and Fast Food,Fast food restaurants,Anniston,Alabama,South,Extended Hours,Q839466,https://pizza.dominos.com/alabama/anniston/5130-c-mcclellan-blvd
+Jack's,QSR and Fast Food,Fast food restaurants,Anniston,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/anniston/5704-mcclellan-blvd
+Papa John's,QSR and Fast Food,Fast food restaurants,Anniston,Alabama,South,Extended Hours,Q2759586,https://locations.papajohns.com/united-states/al/36206/anniston/13-bill-robison-parkway
+Scooter's Coffee,Restaurants and Cafes,Cafes,Anniston,Alabama,South,Standard Hours,Q117280308,https://code.metalocator.com/webapi/api/search/?Itemid=12991&limit=100000
+Sonic,QSR and Fast Food,Fast food restaurants,Anniston,Alabama,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/al/anniston/302-glade-road-east/store-3878/
+Taco Bell,QSR and Fast Food,Fast food restaurants,Anniston,Alabama,South,Extended Hours,Q752941,https://locations.tacobell.com/al/anniston/5552-mcclellan-blvd.html
+Jack's,QSR and Fast Food,Fast food restaurants,Anniston,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/anniston/313-golden-springs-road
+Sonic,QSR and Fast Food,Fast food restaurants,Anniston,Alabama,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/al/anniston/1529-greenbriar-dear-rd/store-3626/
+Cook Out,QSR and Fast Food,Fast food restaurants,Jacksonville,Alabama,South,,Q5166992,https://cookout.com/wp-admin/admin-ajax.php?action=store_search&lat=&lng=-&max_results=50&search_radius=50
+Huddle House,Restaurants and Cafes,Restaurants,Alexandria,Alabama,South,Extended Hours,Q5928324,https://www.huddlehouse.com/locations/al/alexandria/6371-us-highway-431
+Jack's,QSR and Fast Food,Fast food restaurants,Alexandria,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/alexandria/18-big-valley-dr
+Sonic,QSR and Fast Food,Fast food restaurants,Alexandria,Alabama,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/al/alexandria/6401-us-highway-431n/store-3801/
+Subway,QSR and Fast Food,Fast food restaurants,Alexandria,Alabama,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Waffle House,Restaurants and Cafes,Restaurants,Alexandria,Alabama,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/alexandria-al-1744/
+Jack's,QSR and Fast Food,Fast food restaurants,Heflin,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/heflin/115-ross-st
+Subway,QSR and Fast Food,Fast food restaurants,Heflin,Alabama,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Taco Bell,QSR and Fast Food,Fast food restaurants,Heflin,Alabama,South,Extended Hours,Q752941,https://locations.tacobell.com/al/heflin/60-tompkins-st-.html
+Captain D's,QSR and Fast Food,Fast food restaurants,Jacksonville,Alabama,South,Extended Hours,Q5036616,https://locations.captainds.com/us/al/jacksonville/1021-pelham-road-south
+Chick fil A,QSR and Fast Food,Fast food restaurants,Jacksonville,Alabama,South,Extended Hours,Q491516,https://www.chick-fil-a.com/locations/al/jacksonville-al
+Chick fil A,QSR and Fast Food,Fast food restaurants,Jacksonville,Alabama,South,Standard Hours,Q491516,https://www.chick-fil-a.com/locations/al/jacksonville-state-university
+DQ Grill & Chill,QSR and Fast Food,Fast food restaurants,Jacksonville,Alabama,South,,Q1141226,https://www.dairyqueen.com/en-us/locations/al/jacksonville/411-sr-21/13832
+Domino's,QSR and Fast Food,Fast food restaurants,Jacksonville,Alabama,South,Extended Hours,Q839466,https://pizza.dominos.com/alabama/jacksonville/405-pelham-road-s
+Dunkin',QSR and Fast Food,Fast food restaurants,Jacksonville,Alabama,South,Standard Hours,Q847743,https://www.dunkindonuts.com/locations/us/al/jacksonville/602-pelham-road-south/store-364079/
+Huddle House,Restaurants and Cafes,Restaurants,Jacksonville,Alabama,South,Standard Hours,Q5928324,https://www.huddlehouse.com/locations/al/jacksonville/1015-pelham-rd-s
